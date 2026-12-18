@@ -9,7 +9,7 @@ A marketplace is a catalog (`.claude-plugin/marketplace.json`) that points Claud
 | Plugin | Description | Source |
 |--------|-------------|--------|
 | **agents** | Specialist sub-agents for AI-assisted development (backend, frontend, security, review, and more). | [lx-wnk/agents](https://github.com/lx-wnk/agents) |
-| **skills** | Architecture design/review, component design/review, PR review-and-fix, tech-gazette, obsidian, and agent-context lifecycle skills. | [lx-wnk/skills](https://github.com/lx-wnk/skills) |
+| **skills** | Architecture and component design/review, branch/PR/project reviews, reproduce-first debugging, OSS readiness, natural EN/DE writing, sparring, UI motion, session handoff, Obsidian, tech gazette and Agent-Context lifecycle skills. | [lx-wnk/skills](https://github.com/lx-wnk/skills) |
 
 ## Installation
 
@@ -119,6 +119,12 @@ README.md
 ```
 
 Plugin code lives in its own repository (linked in the table above), not in this repo.
+
+**Maintainer note:** `lx-wnk/agents` has no `plugin.json` and keeps its agents in `subagents/`
+(so its group plugins load only their own agents). Claude Code only scans `agents/` by default,
+so the `agents` entry here must list every agent file explicitly. When an agent is added,
+renamed or removed in `lx-wnk/agents`, copy the full-bundle `agents` list from its
+`.claude-plugin/marketplace.json` into this file, or the change does not reach users.
 
 ## License
 

@@ -10,27 +10,58 @@
   "plugins": [
     {
       "name": "agents",
-      "description": "Specialist sub-agents for AI-assisted development, packaged as a Claude Code Plugin.",
+      "description": "21 specialist sub-agents for AI-assisted development: discovery, analysis, architect, backend, frontend, database, devops, debug, refactor, testing, review, security, performance, accessibility, docs and more.",
       "repository": "https://github.com/lx-wnk/agents",
       "license": "MIT",
       "author": {
-          "name": "Alexander Wink",
-          "email": "git@jinnoflife.com"
+        "name": "Alexander Wink",
+        "email": "git@jinnoflife.com"
       },
       "category": "development",
-      "keywords": ["agents", "sub-agents", "development", "ai"],
+      "keywords": [
+        "agents",
+        "sub-agents",
+        "development",
+        "ai"
+      ],
       "source": {
         "source": "github",
         "repo": "lx-wnk/agents"
-      }
+      },
+      "agents": [
+        "./subagents/accessibility.md",
+        "./subagents/agent-tooling.md",
+        "./subagents/analysis.md",
+        "./subagents/architect.md",
+        "./subagents/backend.md",
+        "./subagents/chrome.md",
+        "./subagents/concept.md",
+        "./subagents/database.md",
+        "./subagents/debug.md",
+        "./subagents/devops.md",
+        "./subagents/discovery.md",
+        "./subagents/docs.md",
+        "./subagents/frontend.md",
+        "./subagents/incident.md",
+        "./subagents/performance.md",
+        "./subagents/refactor.md",
+        "./subagents/research.md",
+        "./subagents/review-lite.md",
+        "./subagents/review.md",
+        "./subagents/security.md",
+        "./subagents/testing.md"
+      ]
     },
     {
       "name": "skills",
-      "description": "Architecture design/review, component design/review, PR review-and-fix, tech-gazette, obsidian, and agent-context lifecycle skills.",
+      "description": "Architecture and component design/review, branch/PR/project reviews, reproduce-first debugging, OSS readiness, natural EN/DE writing, sparring, UI motion, session handoff, Obsidian, tech gazette and Agent-Context lifecycle skills.",
       "repository": "https://github.com/lx-wnk/skills",
       "license": "MIT",
       "category": "development",
-      "keywords": ["skills", "ai"],
+      "keywords": [
+        "skills",
+        "ai"
+      ],
       "source": {
         "source": "github",
         "repo": "lx-wnk/skills"
