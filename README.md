@@ -115,6 +115,10 @@ credential prompts.
 ```
 .claude-plugin/
   marketplace.json   # the catalog: name, owner, plugins[]
+.github/workflows/
+  validate.yml       # CI: agents list matches lx-wnk/agents
+scripts/
+  check_agents_list.py
 README.md
 ```
 
@@ -124,7 +128,7 @@ Plugin code lives in its own repository (linked in the table above), not in this
 (so its group plugins load only their own agents). Claude Code only scans `agents/` by default,
 so the `agents` entry here must list every agent file explicitly. When an agent is added,
 renamed or removed in `lx-wnk/agents`, copy the full-bundle `agents` list from its
-`.claude-plugin/marketplace.json` into this file, or the change does not reach users.
+`.claude-plugin/marketplace.json` into this file, or the change does not reach users. CI (`scripts/check_agents_list.py`, also weekly) fails when the lists differ.
 
 ## License
 
